@@ -1,0 +1,20 @@
+{
+  "name": "post-delete-service",
+  "version": "1.0.0",
+  "description": "Azure Service Bus message receiver that deletes posts from MongoDB",
+  "main": "receive.js",
+  "type": "module",
+  "scripts": {
+    "start": "node receive.js",
+    "dev": "node --watch receive.js"
+  },
+  "keywords": ["azure", "service-bus", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/service-bus": "^7.9.5",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
